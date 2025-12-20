@@ -34,6 +34,9 @@ cd JavaScript Shopping Cart Project
 
 A simple and responsive calculator built using **HTML**, **CSS**, and **JavaScript**.
 
+**📸 Screenshot**
+<img width="1859" height="849" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/216644bb-23a3-4b2b-9b05-6258bdaa4e14" />
+
 ```bash
 # Clone the repository
 git clone https://github.com/your-username/javascript-projects.git
